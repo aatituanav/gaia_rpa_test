@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lcFDMQ4w4kew7B1VZS2DlQ" Reference="-wZ_0VtLr0WAyyqtMb-4bw/dXR7_LZaEUmf89M7Sec7UA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="gestiondefiscalias.gob.ec/siaf/informacion/web/noticiasdelito/index.php" CVScreenId="3b675aa7-adf5-4c30-ab3e-c5cb50c2ec49" CvTextArea="25, 443, 256, 12" CvTextArgument="NOTICIA DEL DELITO Nro. 170101811033729" CvType="Text" DesignTimeRectangle="17, 437, 1902, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='resultados' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TH' /&gt;" Guid="edf2737b-6fb8-4d50-8d69-755f21bd493e" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MODULO DE INFORMACION' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b7913971397dd187dae694421da04da2.jpg" xmlns="">0qmA3duhMN0ylJ9FGp89RWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

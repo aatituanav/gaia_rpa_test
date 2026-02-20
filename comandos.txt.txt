@@ -1,0 +1,11 @@
+sqlite3 candidatos.db
+
+
+SELECT * FROM candidatos;
+SELECT * FROM titulos;
+SELECT * FROM delitos;
+```
+
+Para salir:
+```
+.quit

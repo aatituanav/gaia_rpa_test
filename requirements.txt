@@ -1,0 +1,4 @@
+db-sqlite3 == 0.0.1
+beautifulsoup4==4.12.3
+lxml==5.2.1
+requests==2.31.0

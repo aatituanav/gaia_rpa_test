@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9HMKw4Y370-tsNHxQ5Pkew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" DesignTimeRectangle="160, 793, 976, 158" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='formPrincipal_pnlInfoPersonalcontent' tag='DIV' /&gt;" Guid="2be7f56c-c5b2-4753-aa21-ae2d5caa8917" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5dccb7649998762d3c0f0195ba3cc025.jpg" xmlns="">0IxKDhzaf0kalvDzEQAQDkw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

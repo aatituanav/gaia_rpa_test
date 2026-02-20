@@ -1,0 +1,103 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|vZduYYRe8ovs92qCFqGlVaDRoGLErGaTVMJXxppnVM",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "titulo",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ies",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "tipo",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "reconocido_por",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "registro",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "fecha_reg",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "area",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "observacion",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_3|DataTable|n4jTKa6Xgjyk1youzJExyIef0JAM4h8sFG3QRCXZc",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_6",
+        "hash": "NExtractDataGeneric`1_6|DataTable|DWwRsRqGi4mPlNNbqvDLJubADtLQQ4YNBxC2BB36WYA",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "titulo",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ies",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "tipo",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "reconocido_por",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "registro",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "fecha_registro",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "area",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "observacion",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_6|DataTable|MmpFAKwOXQfwo9jcNgjeLUEhy2iqagr68fPvsiUOdc",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    }
+  ]
+}

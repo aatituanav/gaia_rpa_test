@@ -1,0 +1,14 @@
+﻿{
+  "Name": "No existen coincidencia…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "dXR7_LZaEUmf89M7Sec7UA",
+  "Reference": "-wZ_0VtLr0WAyyqtMb-4bw/dXR7_LZaEUmf89M7Sec7UA",
+  "ParentRef": "-wZ_0VtLr0WAyyqtMb-4bw/qtO-4QbmUUOy-MhN-AVKxQ",
+  "Created": "2026-02-20T07:16:58.3692806Z",
+  "Updated": "2026-02-20T07:16:58.3692806Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

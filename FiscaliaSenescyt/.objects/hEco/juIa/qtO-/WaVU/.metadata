@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ingrese los caracteres",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "WaVUQwhTCU2QO17lrzVCkA",
+  "Reference": "-wZ_0VtLr0WAyyqtMb-4bw/WaVUQwhTCU2QO17lrzVCkA",
+  "ParentRef": "-wZ_0VtLr0WAyyqtMb-4bw/qtO-4QbmUUOy-MhN-AVKxQ",
+  "Created": "2026-02-20T04:21:00.6124457Z",
+  "Updated": "2026-02-20T04:21:00.6124457Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

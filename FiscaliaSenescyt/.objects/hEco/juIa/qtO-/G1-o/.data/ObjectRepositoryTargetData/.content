@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ra_4NWRaHkucV4jfarNECg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/G1-o7anY3Ei2dTGQMQGCRg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="cc5c2333-3cee-461d-8407-3a77595caa8f" CvElementArea="189, 551, 133, 35" CvTextArea="238, 563, 36, 11" CvTextArgument="Buscar" CvType="Button" DesignTimeRectangle="191, 552, 130, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='formPrincipal:boton-buscar' tag='BUTTON' /&gt;" Guid="f39b1e12-a811-4232-91eb-e81f0e29d7c0" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="331, 548, 151, 40" FullSelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='4' parentid='formPrincipal:gridCaptcha_content' tableRow='6' tag='DIV' /&gt;" Guid="0b706991-ccba-46e8-8aa1-eb17b9c4891a" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="89a9f2519d0a7f49fd623277e65585f1.jpg" xmlns="">0JrbP4C6OOUqetd8AqKf3Tg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

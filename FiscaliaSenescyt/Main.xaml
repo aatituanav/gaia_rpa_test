@@ -1,0 +1,1177 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/cv" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd3="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable1" xmlns:sd4="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable2" xmlns:sds="clr-namespace:System.Data.SQLite;assembly=System.Data.SQLite" xmlns:uc="clr-namespace:UiPath.CV;assembly=UiPath.CV" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:umam="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamf="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Filters;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umamm="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Models;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:umm="clr-namespace:UiPath.MicrosoftOffice365.Models;assembly=UiPath.MicrosoftOffice365" xmlns:ummm="clr-namespace:UiPath.MicrosoftOffice365.Mail.Models;assembly=UiPath.MicrosoftOffice365" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.MicrosoftOffice365.Activities" xmlns:ws="clr-namespace:Witrics.SQLite;assembly=Witrics.SQLite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Database</x:String>
+      <x:String>UiPath.Database.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Data.SQLite</x:String>
+      <x:String>System.Data.Common</x:String>
+      <x:String>Witrics.SQLite</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Mail.IMAP.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Mail.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Filters</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Models</x:String>
+      <x:String>UiPath.Shared.Services.Graph.Mail.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Mail.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.Core.Activities.OCR.Engines</x:String>
+      <x:String>UiPath.Web.Activities.Http.Models</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.Web.Activities.Http</x:String>
+      <x:String>UiPath.Sdk.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection.Contracts</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Python.Activities</x:String>
+      <x:String>UiPath.Python</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Database</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Data.SQLite</AssemblyReference>
+      <AssemblyReference>Witrics.SQLite.Shared</AssemblyReference>
+      <AssemblyReference>Witrics.SQLite.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>UiPath.Python.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Python</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="945.0000000000001,682.9999999999999" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <StateMachine InitialState="{x:Reference __ReferenceID0}" DisplayName="State Machine" sap:VirtualizedContainerService.HintSize="646,692" sap2010:WorkflowViewState.IdRef="StateMachine_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <av:Point x:Key="ShapeLocation">325,5</av:Point>
+          <x:Double x:Key="StateContainerWidth">827</x:Double>
+          <x:Double x:Key="StateContainerHeight">700</x:Double>
+          <av:PointCollection x:Key="ConnectorLocation">350,55 350,85.00000000000001 310,85.00000000000001 310,110</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State x:Name="__ReferenceID0" DisplayName="Init" sap:VirtualizedContainerService.HintSize="150,60" sap2010:WorkflowViewState.IdRef="State_1">
+        <State.Entry>
+          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="522,1560" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+            <TryCatch.Try>
+              <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="520,1102" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ws:CreateConnection DatabasePath="C:\Users\Andres\Documents\prueba_tecnica_gaia\candidatos.db" DisplayName="Create connection" sap:VirtualizedContainerService.HintSize="486,167" sap2010:WorkflowViewState.IdRef="CreateConnection_1" Output="[sqliteConn]" />
+                <Assign sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[retryCount]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32">[0]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[itemsProcesados]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32">[0]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="486,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="sd:DataTable">[dtCedulas]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="sd:DataTable">[New System.Data.DataTable]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,350" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                  <ui:CommentOut.Body>
+                    <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,248" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:InvokeCode ContinueOnError="{x:Null}" Code="If dtCedulas.Columns.Count = 0 Then&#xD;&#xA;    dtCedulas.Columns.Add(&quot;cedula&quot;)&#xD;&#xA;    dtCedulas.Columns.Add(&quot;apellidos&quot;)&#xD;&#xA;End If&#xD;&#xA;dtCedulas.Rows.Add(&quot;0908813512&quot;, &quot;TITUANA RODRIGUEZ&quot;)" DisplayName="Datos de prueba" sap:VirtualizedContainerService.HintSize="416,188" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+                        <ui:InvokeCode.Arguments>
+                          <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dtCedulas">[dtCedulas]</InOutArgument>
+                        </ui:InvokeCode.Arguments>
+                      </ui:InvokeCode>
+                    </Sequence>
+                  </ui:CommentOut.Body>
+                </ui:CommentOut>
+              </Sequence>
+            </TryCatch.Try>
+            <TryCatch.Catches>
+              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                <ActivityAction x:TypeArguments="s:Exception">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="520,226" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="486,166" sap2010:WorkflowViewState.IdRef="Assign_4">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:Boolean">[initFallido]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                  </Sequence>
+                </ActivityAction>
+              </Catch>
+            </TryCatch.Catches>
+            <TryCatch.Finally>
+              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </TryCatch.Finally>
+          </TryCatch>
+        </State.Entry>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">235,110</av:Point>
+            <av:Size x:Key="ShapeSize">150,60</av:Size>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <State.Transitions>
+          <Transition DisplayName="System Exception" sap:VirtualizedContainerService.HintSize="449.99999999999994,770" sap2010:WorkflowViewState.IdRef="Transition_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:PointCollection x:Key="ConnectorLocation">310,170 310,199.99999999999997 236,199.99999999999997 236,400</av:PointCollection>
+                <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                <x:Int32 x:Key="DestConnectionPointIndex">38</x:Int32>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Transition.Condition>
+              <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="initFallido" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+            </Transition.Condition>
+            <Transition.To>
+              <State x:Name="__ReferenceID4" DisplayName="EndProcess" sap:VirtualizedContainerService.HintSize="150,60" sap2010:WorkflowViewState.IdRef="State_4">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">161,400</av:Point>
+                    <av:Size x:Key="ShapeSize">150,60</av:Size>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <State.Transitions>
+                  <Transition DisplayName="Reiniciar" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_8">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">161,436 131,436 131,143 235,143</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">45</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">41</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.To>
+                      <x:Reference>__ReferenceID0</x:Reference>
+                    </Transition.To>
+                    <Transition.Condition>True</Transition.Condition>
+                  </Transition>
+                  <Transition DisplayName="Apagado" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_9">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">236,460 236,490.00000000000006 367.5,490.00000000000006 367.5,560</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">42</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.Condition>False</Transition.Condition>
+                    <Transition.To>
+                      <State x:Name="__ReferenceID6" DisplayName="Final State" sap:VirtualizedContainerService.HintSize="150,60" sap2010:WorkflowViewState.IdRef="State_5" IsFinal="True">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <av:Point x:Key="ShapeLocation">285,560</av:Point>
+                            <av:Size x:Key="ShapeSize">150,60</av:Size>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </State>
+                    </Transition.To>
+                  </Transition>
+                </State.Transitions>
+              </State>
+            </Transition.To>
+          </Transition>
+          <Transition DisplayName="Init exitoso" sap:VirtualizedContainerService.HintSize="450,770" sap2010:WorkflowViewState.IdRef="Transition_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:PointCollection x:Key="ConnectorLocation">310,170 310,200 454,200 454,250</av:PointCollection>
+                <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                <x:Int32 x:Key="DestConnectionPointIndex">38</x:Int32>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Transition.Condition>
+              <Literal x:TypeArguments="x:Boolean" DisplayName="Literal" sap2010:WorkflowViewState.IdRef="Literal`1_1" Value="True" />
+            </Transition.Condition>
+            <Transition.To>
+              <State x:Name="__ReferenceID3" DisplayName="GetTransactionData" sap:VirtualizedContainerService.HintSize="184,60" sap2010:WorkflowViewState.IdRef="State_2">
+                <State.Entry>
+                  <Sequence sap:VirtualizedContainerService.HintSize="594,4648" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap2010:Annotation.AnnotationText="Toma True cuando:&#xA;&#xA;dtCedulas tenía cédulas y se tomó una → hay trabajo&#xA;Se revisaron correos, había adjuntos, se llenó dtCedulas y se tomó una → hay trabajo&#xA;&#xA;Toma False cuando:&#xA;&#xA;dtCedulas estaba vacío Y no había correos nuevos → no hay trabajo" sap:VirtualizedContainerService.HintSize="560,367" sap2010:WorkflowViewState.IdRef="Assign_5">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:Boolean">[hayItem]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:Boolean">[False]</InArgument>
+                      </Assign.Value>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Assign>
+                    <ui:IfElseIfV2 Condition="[dtCedulas.Rows.Count &gt; 0]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="560,4221" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                      <ui:IfElseIfV2.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="558,3246" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <umam:GetEmailListConnections ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" FolderIdBackup="{x:Reference __ReferenceID1}" FreeTextFilter="{x:Null}" Mailbox="{x:Null}" MailboxBackup="{x:Reference __ReferenceID2}" ManualEntryFolder="{x:Null}" QueryFilter="{x:Null}" AuthScopesInvalid="False" BodyAsHtml="False" BrowserFolder="Bandeja de entrada" BrowserFolderId="AQMkADAwATZiZmYAZC1iZmRmLTdlMTktMDACLTAwCgAuAAADcrXg9VKAek2lj2UR146ivgEAoCW50x3NMEae2_-P9NUwNQAAAgEMAAAA" ConnectionId="7e560426-62a0-4419-a698-f5844c5aacac" DisplayName="Get Email List" EmailList="[listaCorreos]" FilterSelectionMode="ConditionBuilder" sap:VirtualizedContainerService.HintSize="524,284" sap2010:WorkflowViewState.IdRef="GetEmailListConnections_5" Importance="Any" IncludeSubfolders="False" MarkAsRead="False" MaxResults="100" OrderByDate="NewestFirst" SelectionMode="Browse" UnreadOnly="False" UseConnectionService="True" UseSharedMailbox="False" WithAttachmentsOnly="False">
+                            <umam:GetEmailListConnections.Filter>
+                              <umamf:MailFilterCollection LogicalOperator="And">
+                                <umamf:MailFilterCollection.Filters>
+                                  <umamf:MailFilterElement DateValue="{x:Null}" Criteria="From" DateOperator="NewerThan" InStringValue="andres.tituana@isty.edu.ec" StringOperator="Contains" TypeOperator="Equals" TypeValue="Email" />
+                                  <umamf:MailFilterElement DateValue="{x:Null}" Criteria="Attachment" DateOperator="NewerThan" InStringValue="cedula" StringOperator="Contains" TypeOperator="Equals" TypeValue="Email" />
+                                </umamf:MailFilterCollection.Filters>
+                              </umamf:MailFilterCollection>
+                            </umam:GetEmailListConnections.Filter>
+                            <umam:GetEmailListConnections.FilterSelectionBackup>
+                              <usau:BackupSlot x:TypeArguments="umame:FilterMode" StoredValue="ConditionBuilder">
+                                <usau:BackupSlot.BackupValues>
+                                  <scg:Dictionary x:TypeArguments="umame:FilterMode, scg:List(x:Object)" />
+                                </usau:BackupSlot.BackupValues>
+                              </usau:BackupSlot>
+                            </umam:GetEmailListConnections.FilterSelectionBackup>
+                            <umam:GetEmailListConnections.MailFolderArgument>
+                              <umamm:MailFolderArgument ConnectionDescriptor="{x:Null}" ManualEntryFolder="{x:Null}" BrowserFolder="Bandeja de entrada" BrowserFolderId="AQMkADAwATZiZmYAZC1iZmRmLTdlMTktMDACLTAwCgAuAAADcrXg9VKAek2lj2UR146ivgEAoCW50x3NMEae2_-P9NUwNQAAAgEMAAAA" ConnectionKey="7e560426-62a0-4419-a698-f5844c5aacac" SelectionMode="Browse">
+                                <umamm:MailFolderArgument.Backup>
+                                  <usau:BackupSlot x:TypeArguments="umame:ItemSelectionMode" x:Name="__ReferenceID1" StoredValue="Browse">
+                                    <usau:BackupSlot.BackupValues>
+                                      <scg:Dictionary x:TypeArguments="umame:ItemSelectionMode, scg:List(x:Object)" />
+                                    </usau:BackupSlot.BackupValues>
+                                  </usau:BackupSlot>
+                                </umamm:MailFolderArgument.Backup>
+                              </umamm:MailFolderArgument>
+                            </umam:GetEmailListConnections.MailFolderArgument>
+                            <umam:GetEmailListConnections.MailboxArg>
+                              <umamm:MailboxArgument SharedMailbox="{x:Null}" UseSharedMailbox="False">
+                                <umamm:MailboxArgument.Backup>
+                                  <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID2" StoredValue="NoMailbox">
+                                    <usau:BackupSlot.BackupValues>
+                                      <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                                    </usau:BackupSlot.BackupValues>
+                                  </usau:BackupSlot>
+                                </umamm:MailboxArgument.Backup>
+                              </umamm:MailboxArgument>
+                            </umam:GetEmailListConnections.MailboxArg>
+                          </umam:GetEmailListConnections>
+                          <If Condition="[listaCorreos IsNot Nothing AndAlso listaCorreos.Count &gt; 0]" sap:VirtualizedContainerService.HintSize="524,2902" sap2010:WorkflowViewState.IdRef="If_1">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="522,2682" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:Boolean">[hayItem]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <ui:ForEach x:TypeArguments="umm:Office365Message" CurrentIndex="{x:Null}" DisplayName="For Each correo" sap:VirtualizedContainerService.HintSize="488,1618" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[listaCorreos]">
+                                  <ui:ForEach.Body>
+                                    <ActivityAction x:TypeArguments="umm:Office365Message">
+                                      <ActivityAction.Argument>
+                                        <DelegateInArgument x:TypeArguments="umm:Office365Message" Name="correo" />
+                                      </ActivityAction.Argument>
+                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="486,1487" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <If Condition="[correo.AttachmentCount &gt; 0]" sap:VirtualizedContainerService.HintSize="452,1427" sap2010:WorkflowViewState.IdRef="If_2">
+                                          <If.Then>
+                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,1207" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                              <Sequence.Variables>
+                                                <Variable x:TypeArguments="sd:DataTable" Name="dtNuevo" />
+                                                <Variable x:TypeArguments="ummm:O365AttachmentLocalItem[]" Name="listaArchivos" />
+                                              </Sequence.Variables>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <umam:DownloadEmailAttachments ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Filter="{x:Null}" Result="{x:Null}" AuthScopesInvalid="False" ConflictResolution="[UiPath.MicrosoftOffice365.Enums.ConflictBehavior.Replace]" ConnectionId="7e560426-62a0-4419-a698-f5844c5aacac" DestinationPath="C:\Users\Andres\Documents\prueba_tecnica_gaia\adjuntos" DisplayName="Download Email Attachments" Email="[correo]" ExcludeInlineAttachments="True" FilterByFileNames="*.xlsx" sap:VirtualizedContainerService.HintSize="416,237" sap2010:WorkflowViewState.IdRef="DownloadEmailAttachments_1" NewResult="[listaArchivos]" SearchMode="UseSimple" UseConnectionService="True" />
+                                              <ui:ReadRange Range="{x:Null}" AddHeaders="True" DataTable="[dtNuevo]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="ReadRange_2" SheetName="Sheet1" WorkbookPath="[listaArchivos(0).LocalPath]" />
+                                              <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_12">
+                                                <Assign.To>
+                                                  <OutArgument x:TypeArguments="x:String">[dtNuevo.Columns(0).ColumnName]</OutArgument>
+                                                </Assign.To>
+                                                <Assign.Value>
+                                                  <InArgument x:TypeArguments="x:String">["cedula"]</InArgument>
+                                                </Assign.Value>
+                                              </Assign>
+                                              <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_13">
+                                                <Assign.To>
+                                                  <OutArgument x:TypeArguments="x:String">[dtNuevo.Columns(1).ColumnName]</OutArgument>
+                                                </Assign.To>
+                                                <Assign.Value>
+                                                  <InArgument x:TypeArguments="x:String">["apellidos"]</InArgument>
+                                                </Assign.Value>
+                                              </Assign>
+                                              <ui:MergeDataTable Destination="[dtCedulas]" DisplayName="Merge Data Table" sap:VirtualizedContainerService.HintSize="416,167" sap2010:WorkflowViewState.IdRef="MergeDataTable_1" MissingSchemaAction="Add" Source="[dtNuevo]" />
+                                              <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_9">
+                                                <Assign.To>
+                                                  <OutArgument x:TypeArguments="x:Boolean">[hayItem]</OutArgument>
+                                                </Assign.To>
+                                                <Assign.Value>
+                                                  <InArgument x:TypeArguments="x:Boolean">[dtCedulas.Rows.Count &gt; 0]</InArgument>
+                                                </Assign.Value>
+                                              </Assign>
+                                            </Sequence>
+                                          </If.Then>
+                                          <If.Else>
+                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </Sequence>
+                                          </If.Else>
+                                        </If>
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </ui:ForEach.Body>
+                                </ui:ForEach>
+                                <Assign sap2010:Annotation.AnnotationText="Después de obtener los correos, se asigna el primer correo a la variable para que el dispacher tabaje con ella" DisplayName="Asignar cédula" sap:VirtualizedContainerService.HintSize="488,236" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[cedulaActual]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[dtCedulas.Rows(0)("cedula").ToString]</InArgument>
+                                  </Assign.Value>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Assign>
+                                <Assign DisplayName="Asignar apellidos" sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_19">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[apellidoActual]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[dtCedulas.Rows(0)("apellidos").ToString]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <ui:RemoveDataRow Row="{x:Null}" DataTable="[dtCedulas]" DisplayName="Eliminar cédula de cola" sap:VirtualizedContainerService.HintSize="488,221" sap2010:WorkflowViewState.IdRef="RemoveDataRow_2" RowIndex="0" />
+                                <Assign sap2010:Annotation.AnnotationText="la bandera indica si existen items " DisplayName="activar flag" sap:VirtualizedContainerService.HintSize="488,197" sap2010:WorkflowViewState.IdRef="Assign_11">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:Boolean">[hayItem]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                                  </Assign.Value>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="522,90" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </ui:IfElseIfV2.Else>
+                      <ui:IfElseIfV2.ElseIfs>
+                        <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True" />
+                      </ui:IfElseIfV2.ElseIfs>
+                      <ui:IfElseIfV2.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="558,797" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="Assign_6">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[cedulaActual]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[dtCedulas.Rows(0)("cedula").ToString]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <Assign sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="Assign_18">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[apellidoActual]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[dtCedulas.Rows(0)("apellidos").ToString]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <ui:RemoveDataRow Row="{x:Null}" DataTable="[dtCedulas]" DisplayName="Remove Data Row" sap:VirtualizedContainerService.HintSize="524,221" sap2010:WorkflowViewState.IdRef="RemoveDataRow_1" RowIndex="0" />
+                          <Assign sap:VirtualizedContainerService.HintSize="524,166" sap2010:WorkflowViewState.IdRef="Assign_7">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:Boolean">[hayItem]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </ui:IfElseIfV2.Then>
+                    </ui:IfElseIfV2>
+                  </Sequence>
+                </State.Entry>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">362,250</av:Point>
+                    <av:Size x:Key="ShapeSize">184,60</av:Size>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <State.Transitions>
+                  <Transition DisplayName="Nuevo item" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">454,310 454,340 564.5,340 564.5,430</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">38</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.Condition>
+                      <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="hayItem = True" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                    </Transition.Condition>
+                    <Transition.To>
+                      <State x:Name="__ReferenceID5" DisplayName="ProcessTransaction" sap:VirtualizedContainerService.HintSize="640,5904.999999999999" sap2010:WorkflowViewState.IdRef="State_3">
+                        <State.Entry>
+                          <Sequence sap:VirtualizedContainerService.HintSize="594,5484" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="560,5424" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                              <TryCatch.Try>
+                                <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="558,4768" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                  <Sequence.Variables>
+                                    <Variable x:TypeArguments="x:String" Name="errorMsg" />
+                                    <Variable x:TypeArguments="x:String" Name="clasificacionFinal" />
+                                    <Variable x:TypeArguments="sd:DataTable" Name="dtDelitos" />
+                                    <Variable x:TypeArguments="x:String" Name="jsonFiscalia" />
+                                    <Variable x:TypeArguments="x:String" Name="variable1" />
+                                    <Variable x:TypeArguments="x:String" Name="textoCaptcha" />
+                                    <Variable x:TypeArguments="sd3:DataTable1" Name="extractedDataTableThird" />
+                                    <Variable x:TypeArguments="sd4:DataTable2" Name="extractedDataTableFourth" />
+                                  </Sequence.Variables>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Always]" DisplayName="Firefox MINEDEC - Ministerio De Educación, De" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,3215" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="33070536-dad1-46dc-9700-db4d1847e2cc" Version="V2">
+                                    <uix:NApplicationCard.Body>
+                                      <ActivityAction x:TypeArguments="x:Object">
+                                        <ActivityAction.Argument>
+                                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                        </ActivityAction.Argument>
+                                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,3012" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" sap2010:Annotation.AnnotationText="Se utiliza un retry scope para reintentar la resolucion del captcha " DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="488,2675" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="3" RetryInterval="00:00:02">
+                                            <ui:RetryScope.ActivityBody>
+                                              <ActivityAction>
+                                                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="486,1994" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="[UiPath.UIAutomationNext.Enums.NClickMode.None]" ClipboardMode="Never" DisplayName="Type Into 'Identificación(Cédula/P…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,298" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Text="[cedulaActual]" Version="V5">
+                                                    <uix:NTypeInto.Target>
+                                                      <uix:TargetAnchorable BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="621e4a08-1ed9-41af-88b2-7d0637ab72db" ContentHash="l-bvZFflu0WR1jDepRfQmQ" CvElementArea="180, 442, 303, 28" CvType="InputBox" DesignTimeRectangle="180, 443, 303, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='formPrincipal:identificacion' type='text' tag='INPUT' class='ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all' placeholder='Identificación (Cédula/Pasaporte/D.I. País de origen)' aaname='Identificación(Cédula/Pasaporte/D.I. País de origen)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ce041134-5680-458d-86c8-61b9523852bb" InformativeScreenshot="1f17407a806d1ea85849b33feaad38e3.jpg" IsResponsive="True" Reference="-wZ_0VtLr0WAyyqtMb-4bw/SGKnmd-1aUuAyG0Iyj__CA" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                        <uix:TargetAnchorable.Anchors>
+                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                            <uix:Target CVScreenId="621e4a08-1ed9-41af-88b2-7d0637ab72db" CvTextArea="178, 415, 272, 14" CvTextArgument="Identificación(Cédula/Pasaporte/D.I. País de origen)" CvType="Text" DesignTimeRectangle="180, 413, 269, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='formPrincipal:j_idt17' type='' tag='LABEL' class='ui-outputlabel ui-widget' aaname='Identificación(Cédula/Pasaporte/D.I. País de origen)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Identificación(Cédula/Pasaporte/D.I. País de origen)' /&gt;" Guid="2693b8aa-d7c3-41ee-86cb-dc41be8c374c" SearchSteps="FuzzySelector, CV" />
+                                                          </scg:List>
+                                                        </uix:TargetAnchorable.Anchors>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NTypeInto.Target>
+                                                    <uix:NTypeInto.VerifyOptions>
+                                                      <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" ExpectedText="[Nothing]" Mode="Appears">
+                                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                      </uix:VerifyExecutionTypeIntoOptions>
+                                                    </uix:NTypeInto.VerifyOptions>
+                                                  </uix:NTypeInto>
+                                                  <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" CvMethod="ElementDetection, OCR" DesignTimeCacheId="eb45b49b-1198-44ef-abc5-63ca98ce9594" DisplayName="Obtener texto captcha" sap:VirtualizedContainerService.HintSize="452,596" sap2010:WorkflowViewState.IdRef="CVScope_2" SendOnPremData="False" Version="V6">
+                                                    <p:CVScope.Body>
+                                                      <ActivityAction x:TypeArguments="x:Object">
+                                                        <ActivityAction.Argument>
+                                                          <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+                                                        </ActivityAction.Argument>
+                                                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,306" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                          <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: InputBox (11,4,132,35)&quot; +&#xD;&#xA;&quot;Anchor: InputBox (160,4,133,28)&quot;]" DesignTimeCacheId="669a544c-790c-4f2c-8e76-9e377c500f29" DesignTimeScaleFactor="1" DisplayName="CV Get Text - 'Inputbox'" sap:VirtualizedContainerService.HintSize="400,246" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_1" InformativeScreenshot="1db8c11775e1487ac3dbf31ef2ce1948" NumberOfScrolls="2" RefreshBefore="True" Result="[textoCaptcha]" ScrollDirection="None" Version="V6">
+                                                            <p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                                                              <uc:CvDescriptor Id="41ef642e-0485-43ce-b8af-2206491d5586">
+                                                                <uc:CvDescriptor.Anchors>
+                                                                  <x:Array Type="uc:CvElementDescriptor">
+                                                                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="160, 4, 133, 28" ElementType="InputBox" />
+                                                                  </x:Array>
+                                                                </uc:CvDescriptor.Anchors>
+                                                                <uc:CvDescriptor.Target>
+                                                                  <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="11, 4, 132, 35" ElementType="InputBox" />
+                                                                </uc:CvDescriptor.Target>
+                                                              </uc:CvDescriptor>
+                                                            </p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                                                          </p:CvGetTextWithDescriptor>
+                                                        </Sequence>
+                                                      </ActivityAction>
+                                                    </p:CVScope.Body>
+                                                    <p:CVScope.DesignTimeCache>
+                                                      <uc:CVCache CvUiElements="{x:Null}" OcrTexts="{x:Null}" DataSent="False" />
+                                                    </p:CVScope.DesignTimeCache>
+                                                    <p:CVScope.DesignTimeCacheContainer>
+                                                      <uc:CvCacheContainer>
+                                                        <uc:CvCacheContainer.Caches>
+                                                          <scg:List x:TypeArguments="uc:CVCache" Capacity="2">
+                                                            <uc:CVCache DataSent="False" DisplayName="Screen CV Get Text - InputBox (Main)" Id="eb45b49b-1198-44ef-abc5-63ca98ce9594" InformativeScreenshot="4e39600c65e758d2bc9ceeaf0bccbc33" LogicalPosition="236, 507" OcrText="17Lp" Position="236, 507" ScreenshotGuid="c01f12c7-5089-4e10-b104-f2ac3568b33d" ServerVersion="24.10.5.1">
+                                                              <uc:CVCache.CvAnchorRelations>
+                                                                <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="4">
+                                                                  <uc:AnchorRelationInfo IsTargetText="False" Target="0">
+                                                                    <uc:AnchorRelationInfo.Anchors>
+                                                                      <x:Array Type="x:Int32">
+                                                                        <x:Int32>0</x:Int32>
+                                                                      </x:Array>
+                                                                    </uc:AnchorRelationInfo.Anchors>
+                                                                  </uc:AnchorRelationInfo>
+                                                                </scg:List>
+                                                              </uc:CVCache.CvAnchorRelations>
+                                                              <uc:CVCache.CvUiElements>
+                                                                <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="4">
+                                                                  <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="7, 2, 138, 37" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="10, 2, 48, 32" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="6, 2, 138, 36" />
+                                                                </scg:List>
+                                                              </uc:CVCache.CvUiElements>
+                                                              <uc:CVCache.OcrTexts>
+                                                                <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="1">
+                                                                  <uc:OcrTextInfo Region="10, 3, 71, 29" Text="17Lp" />
+                                                                </scg:List>
+                                                              </uc:CVCache.OcrTexts>
+                                                            </uc:CVCache>
+                                                            <uc:CVCache DataSent="False" DisplayName="Screen CV Get Text - '1jf1'" Id="669a544c-790c-4f2c-8e76-9e377c500f29" InformativeScreenshot="d05d96c363e9c0fcad42acae10a2faa7" LogicalPosition="236, 507" OcrText="1jf1 Buscar X Ingrese los caracteres" Position="236, 507" ScreenshotGuid="1a84e984-a843-4276-ac21-ca5e4d3c4cc2" ServerVersion="24.10.5.1">
+                                                              <uc:CVCache.CvAnchorRelations>
+                                                                <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="4">
+                                                                  <uc:AnchorRelationInfo IsTargetText="False" Target="3">
+                                                                    <uc:AnchorRelationInfo.Anchors>
+                                                                      <x:Array Type="x:Int32">
+                                                                        <x:Int32>0</x:Int32>
+                                                                      </x:Array>
+                                                                    </uc:AnchorRelationInfo.Anchors>
+                                                                  </uc:AnchorRelationInfo>
+                                                                </scg:List>
+                                                              </uc:CVCache.CvAnchorRelations>
+                                                              <uc:CVCache.CvUiElements>
+                                                                <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="8">
+                                                                  <uc:CvElementInfo Category="Button" Description="Button" Region="10, 44, 132, 36" />
+                                                                  <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="160, 4, 133, 28" />
+                                                                  <uc:CvElementInfo Category="Icon" Description="Icon" Region="172, 48, 15, 16" />
+                                                                  <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="11, 4, 132, 35" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="165, 43, 123, 40" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="12, 5, 35, 30" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="11, 4, 132, 35" />
+                                                                  <uc:CvElementInfo Description="{x:Null}" Category="CheckBox" Confidence="Runtime" Region="173, 49, 14, 14" />
+                                                                </scg:List>
+                                                              </uc:CVCache.CvUiElements>
+                                                              <uc:CVCache.OcrTexts>
+                                                                <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="6">
+                                                                  <uc:OcrTextInfo Region="12, 3, 71, 30" Text="1jf1" />
+                                                                  <uc:OcrTextInfo Region="58, 56, 36, 11" Text="Buscar" />
+                                                                  <uc:OcrTextInfo Region="174, 50, 10, 10" Text="X" />
+                                                                  <uc:OcrTextInfo Region="192, 50, 38, 13" Text="Ingrese" />
+                                                                  <uc:OcrTextInfo Region="232, 50, 16, 11" Text="los" />
+                                                                  <uc:OcrTextInfo Region="171, 67, 53, 11" Text="caracteres" />
+                                                                </scg:List>
+                                                              </uc:CVCache.OcrTexts>
+                                                            </uc:CVCache>
+                                                          </scg:List>
+                                                        </uc:CvCacheContainer.Caches>
+                                                      </uc:CvCacheContainer>
+                                                    </p:CVScope.DesignTimeCacheContainer>
+                                                    <p:CVScope.OCREngine>
+                                                      <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+                                                        <ActivityFunc.Argument>
+                                                          <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+                                                        </ActivityFunc.Argument>
+                                                        <p1:UiPathScreenOCR ApiKey="{x:Null}" Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseAccents="{x:Null}" UseLocalServer="{x:Null}" ComputeSkewAngle="False" DisplayName="UiPath Screen OCR" ExtractWords="True" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_2" Image="[Image]" Language="auto" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" UseSeparateOcrProcess="True" />
+                                                      </ActivityFunc>
+                                                    </p:CVScope.OCREngine>
+                                                    <p:CVScope.Target>
+                                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="d4582f76-9cd1-45fe-9ff9-0f4dc7b1d4a3" InformativeScreenshot="879bf76f8154ee265fd1f7a0e1ad5a82" Selector="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;&#xD;&#xA;&lt;webctrl id='formPrincipal:gridCaptcha_content' tag='DIV' /&gt;" WaitForReady="INTERACTIVE">
+                                                        <ui:Target.TimeoutMS>
+                                                          <InArgument x:TypeArguments="x:Int32" />
+                                                        </ui:Target.TimeoutMS>
+                                                      </ui:Target>
+                                                    </p:CVScope.Target>
+                                                    <p:CVScope.UseLocalServer>
+                                                      <InArgument x:TypeArguments="x:Boolean" />
+                                                    </p:CVScope.UseLocalServer>
+                                                  </p:CVScope>
+                                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into '*Ingrese los caracteres'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="HardwareEvents" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Text="[textoCaptcha]" Version="V5">
+                                                    <uix:NTypeInto.Target>
+                                                      <uix:TargetAnchorable BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="cc5c2333-3cee-461d-8407-3a77595caa8f" ContentHash="t6C84eBIN0Wj-BxvraPFRQ" CvElementArea="339, 511, 134, 29" CvType="InputBox" DesignTimeRectangle="341, 512, 131, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='formPrincipal:captchaSellerInput' type='text' tag='INPUT' class='ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="f8abf346-0024-4847-98b3-a6e51fb1eb82" InformativeScreenshot="e695372c2ceda6eaa601185e95bbb19e.jpg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/WaVUQwhTCU2QO17lrzVCkA" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                        <uix:TargetAnchorable.Anchors>
+                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                            <uix:Target CVScreenId="cc5c2333-3cee-461d-8407-3a77595caa8f" CvTextArea="179, 480, 122, 13" CvTextArgument="*Ingrese los caracteres" CvType="Text" DesignTimeRectangle="180, 477, 120, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='*Ingrese los caracteres' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='*Ingrese los caracteres' /&gt;" Guid="e7765a5b-c033-4908-9605-1d99dd5d556d" SearchSteps="FuzzySelector, CV" />
+                                                          </scg:List>
+                                                        </uix:TargetAnchorable.Anchors>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NTypeInto.Target>
+                                                    <uix:NTypeInto.VerifyOptions>
+                                                      <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                      </uix:VerifyExecutionTypeIntoOptions>
+                                                    </uix:NTypeInto.VerifyOptions>
+                                                  </uix:NTypeInto>
+                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Buscar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Version="V5">
+                                                    <uix:NClick.Target>
+                                                      <uix:TargetAnchorable BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="cc5c2333-3cee-461d-8407-3a77595caa8f" ContentHash="Ra_4NWRaHkucV4jfarNECg" CvElementArea="189, 551, 133, 35" CvTextArea="238, 563, 36, 11" CvTextArgument="Buscar" CvType="Button" DesignTimeRectangle="191, 552, 130, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='formPrincipal:boton-buscar' tag='BUTTON' /&gt;" Guid="f39b1e12-a811-4232-91eb-e81f0e29d7c0" InformativeScreenshot="89a9f2519d0a7f49fd623277e65585f1.jpg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/G1-o7anY3Ei2dTGQMQGCRg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                        <uix:TargetAnchorable.Anchors>
+                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                            <uix:Target DesignTimeRectangle="331, 548, 151, 40" FullSelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='4' parentid='formPrincipal:gridCaptcha_content' tableRow='6' tag='DIV' /&gt;" Guid="0b706991-ccba-46e8-8aa1-eb17b9c4891a" SearchSteps="Selector" />
+                                                          </scg:List>
+                                                        </uix:TargetAnchorable.Anchors>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NClick.Target>
+                                                  </uix:NClick>
+                                                  <uix:NCheckState DisplayName="Esperar fallo captcha" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,600" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Timeout="3" Version="V5">
+                                                    <uix:NCheckState.IfExists>
+                                                      <Sequence DisplayName="Excepcion captcha" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <Throw Exception="[New Exception(&quot;Captcha fallido&quot;)]" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                                                      </Sequence>
+                                                    </uix:NCheckState.IfExists>
+                                                    <uix:NCheckState.IfNotExists>
+                                                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </Sequence>
+                                                    </uix:NCheckState.IfNotExists>
+                                                    <uix:NCheckState.Target>
+                                                      <uix:TargetAnchorable BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="354edbc4-54d1-485d-8d80-3399fa6de4df" ContentHash="Q5QfZ5qQ_UWzxgE3kRIZmA" CvElementArea="180, 605, 304, 40" CvTextArea="225, 620, 144, 11" CvTextArgument="Error Caracteres incorrectos" CvType="Button" DesignTimeRectangle="216, 618, 231, 16" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' /&gt;&lt;webctrl tableRow='7' tag='LI' /&gt;" Guid="c9985a13-58f2-4201-be97-ef01e4c83565" InformativeScreenshot="99b58c3bbf4a77a996f8ca5dc90b9971.jpg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/CTp7vkYkA0upG3gPzOrgFg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                        <uix:TargetAnchorable.Anchors>
+                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                            <uix:Target CVScreenId="354edbc4-54d1-485d-8d80-3399fa6de4df" CvElementArea="180, 605, 304, 40" CvTextArea="257, 620, 112, 11" CvTextArgument="Caracteres incorrectos" CvType="Button" DesignTimeRectangle="258, 620, 111, 12" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='ui-messages-error-detail' type='' tag='SPAN' aaname='Caracteres incorrectos' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Caracteres incorrectos' /&gt;" Guid="af80a674-343e-480c-9c0d-8aad23435fd2" SearchSteps="FuzzySelector, CV" />
+                                                          </scg:List>
+                                                        </uix:TargetAnchorable.Anchors>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NCheckState.Target>
+                                                  </uix:NCheckState>
+                                                </Sequence>
+                                              </ActivityAction>
+                                            </ui:RetryScope.ActivityBody>
+                                            <ui:RetryScope.Condition>
+                                              <ActivityFunc x:TypeArguments="x:Boolean">
+                                                <uix:NCheckState DisplayName="Esperar carga de tabla titulos" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="462,493" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Version="V5">
+                                                  <uix:NCheckState.IfExists>
+                                                    <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                    </Sequence>
+                                                  </uix:NCheckState.IfExists>
+                                                  <uix:NCheckState.IfNotExists>
+                                                    <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                    </Sequence>
+                                                  </uix:NCheckState.IfNotExists>
+                                                  <uix:NCheckState.Target>
+                                                    <uix:TargetAnchorable BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" ContentHash="9HMKw4Y370-tsNHxQ5Pkew" DesignTimeRectangle="160, 793, 976, 158" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='formPrincipal_pnlInfoPersonalcontent' tag='DIV' /&gt;" Guid="2be7f56c-c5b2-4753-aa21-ae2d5caa8917" InformativeScreenshot="5dccb7649998762d3c0f0195ba3cc025.jpg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/ss2XAII_eE23hHrK48fDiQ" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                  </uix:NCheckState.Target>
+                                                </uix:NCheckState>
+                                              </ActivityFunc>
+                                            </ui:RetryScope.Condition>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:RetryScope>
+                                          <uix:NExtractDataGeneric x:TypeArguments="sd3:DataTable1" ContinueOnError="True" DisplayName="Extraer titulo tercer grado" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Título' ReferenceIdx='0' Name='titulo'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Institución de Educación Superior' ReferenceIdx='1' Name='ies'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Tipo' ReferenceIdx='2' Name='tipo'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Reconocido Por' ReferenceIdx='3' Name='reconocido_por'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Número de Registro' ReferenceIdx='4' Name='registro'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Fecha de Registro' ReferenceIdx='5' Name='fecha_reg'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Área o Campo de Conocimiento' ReferenceIdx='6' Name='area'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Observación' ReferenceIdx='7' Name='observacion'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Título' attr='fulltext' /&gt;&lt;column name='Institución de Educación Superior' attr='fulltext' /&gt;&lt;column name='Tipo' attr='fulltext' /&gt;&lt;column name='Reconocido Por' attr='fulltext' /&gt;&lt;column name='Número de Registro' attr='fulltext' /&gt;&lt;column name='Fecha de Registro' attr='fulltext' /&gt;&lt;column name='Área o Campo de Conocimiento' attr='fulltext' /&gt;&lt;column name='Observación' attr='fulltext' /&gt;&lt;/extract-table&gt;" ExtractedData="[extractedDataTableThird]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,143" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_3" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Version="V5">
+                                            <uix:NExtractDataGeneric.Target>
+                                              <uix:TargetAnchorable BrowserURL="https://www.senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" DesignTimeRectangle="239, 804, 1458, 94" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Título Institución de Educación Superior Tipo Reconocido Por Número de Registro Fecha de Registro Área o Campo de Conocimiento Observación' idx='2' tag='TABLE' /&gt;" Guid="76b444fe-e508-4073-b548-a70bccd10084" InformativeScreenshot="ea0c5bc5012ea9020f014c4c1da0ad8c.jpg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NExtractDataGeneric.Target>
+                                          </uix:NExtractDataGeneric>
+                                          <uix:NExtractDataGeneric x:TypeArguments="sd4:DataTable2" ContinueOnError="True" DisplayName="Extraer titulo cuarto grado" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Título' ReferenceIdx='0' Name='titulo'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Institución de Educación Superior' ReferenceIdx='1' Name='ies'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Tipo' ReferenceIdx='2' Name='tipo'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Reconocido Por' ReferenceIdx='3' Name='reconocido_por'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Número de Registro' ReferenceIdx='4' Name='registro'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Fecha de Registro' ReferenceIdx='5' Name='fecha_registro'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Área o Campo de Conocimiento' ReferenceIdx='6' Name='area'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Observación' ReferenceIdx='7' Name='observacion'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Título' attr='fulltext' /&gt;&lt;column name='Institución de Educación Superior' attr='fulltext' /&gt;&lt;column name='Tipo' attr='fulltext' /&gt;&lt;column name='Reconocido Por' attr='fulltext' /&gt;&lt;column name='Número de Registro' attr='fulltext' /&gt;&lt;column name='Fecha de Registro' attr='fulltext' /&gt;&lt;column name='Área o Campo de Conocimiento' attr='fulltext' /&gt;&lt;column name='Observación' attr='fulltext' /&gt;&lt;/extract-table&gt;" ExtractedData="[extractedDataTableFourth]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,134" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_6" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="33070536-dad1-46dc-9700-db4d1847e2cc" Version="V5">
+                                            <uix:NExtractDataGeneric.Target>
+                                              <uix:TargetAnchorable BrowserURL="https://www.senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" DesignTimeRectangle="239, 527, 1458, 187" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Título Institución de Educación Superior Tipo Reconocido Por Número de Registro Fecha de Registro Área o Campo de Conocimiento Observación' tag='TABLE' /&gt;" Guid="0d95bb50-a933-493b-b46b-b3f1f02d813f" InformativeScreenshot="a5b3e50bc089d772427c1f847d51204e.jpg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NExtractDataGeneric.Target>
+                                          </uix:NExtractDataGeneric>
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </uix:NApplicationCard.Body>
+                                    <uix:NApplicationCard.OCREngine>
+                                      <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+                                        <ActivityFunc.Argument>
+                                          <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+                                        </ActivityFunc.Argument>
+                                      </ActivityFunc>
+                                    </uix:NApplicationCard.OCREngine>
+                                    <uix:NApplicationCard.TargetApp>
+                                      <uix:TargetApp Area="326, 81, 1296, 936" BrowserType="Firefox" ContentHash="JNjrAzfXI0y7Myq9UHCUGQ" IconBase64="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" InformativeScreenshot="669dbefe1941229f7fa66dfe9c1aadfd.jpg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/qtO-4QbmUUOy-MhN-AVKxQ" Selector="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" Url="https://www.senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" Version="V2">
+                                        <uix:TargetApp.Arguments>
+                                          <InArgument x:TypeArguments="x:String" />
+                                        </uix:TargetApp.Arguments>
+                                        <uix:TargetApp.WorkingDirectory>
+                                          <InArgument x:TypeArguments="x:String" />
+                                        </uix:TargetApp.WorkingDirectory>
+                                      </uix:TargetApp>
+                                    </uix:NApplicationCard.TargetApp>
+                                  </uix:NApplicationCard>
+                                  <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim psi As New System.Diagnostics.ProcessStartInfo()&#xA;psi.FileName = &quot;C:\Users\Andres\Documents\prueba_tecnica_gaia\venv310\Scripts\python.exe&quot;&#xA;psi.Arguments = &quot;C:\Users\Andres\Documents\prueba_tecnica_gaia\fiscalia_client.py &quot; &amp; cedulaActual&#xA;psi.WorkingDirectory = &quot;C:\Users\Andres\Documents\prueba_tecnica_gaia&quot;&#xA;psi.UseShellExecute = False&#xA;psi.RedirectStandardOutput = True&#xA;psi.RedirectStandardError = True&#xA;psi.CreateNoWindow = True&#xA;&#xA;Dim proc As System.Diagnostics.Process = System.Diagnostics.Process.Start(psi)&#xA;Dim stdOut As String = proc.StandardOutput.ReadToEnd()&#xA;Dim stdErr As String = proc.StandardError.ReadToEnd()&#xA;proc.WaitForExit()&#xA;&#xA;If stdOut &lt;&gt; &quot;&quot; Then&#xA;    jsonFiscalia = stdOut&#xA;Else&#xA;    jsonFiscalia = &quot;ERROR: &quot; &amp; stdErr&#xA;End If" DisplayName="Obtener datos fiscalía" sap:VirtualizedContainerService.HintSize="524,197" sap2010:WorkflowViewState.IdRef="InvokeCode_2">
+                                    <ui:InvokeCode.Arguments>
+                                      <OutArgument x:TypeArguments="x:String" x:Key="jsonFiscalia">[jsonFiscalia]</OutArgument>
+                                      <InArgument x:TypeArguments="x:String" x:Key="cedulaActual">[cedulaActual]</InArgument>
+                                    </ui:InvokeCode.Arguments>
+                                  </ui:InvokeCode>
+                                  <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim jObj = Newtonsoft.Json.Linq.JObject.Parse(jsonFiscalia)&#xA;tieneAntecedentes = CBool(jObj(&quot;tiene_antecedentes_relevantes&quot;))&#xA;dtDelitos = Newtonsoft.Json.JsonConvert.DeserializeObject(Of System.Data.DataTable)(jObj(&quot;casos&quot;).ToString())" DisplayName="Convertir a json" sap:VirtualizedContainerService.HintSize="524,197" sap2010:WorkflowViewState.IdRef="InvokeCode_3">
+                                    <ui:InvokeCode.Arguments>
+                                      <InArgument x:TypeArguments="x:String" x:Key="jsonFiscalia">[jsonFiscalia]</InArgument>
+                                      <OutArgument x:TypeArguments="x:Boolean" x:Key="tieneAntecedentes">[tieneAntecedentes]</OutArgument>
+                                      <OutArgument x:TypeArguments="sd:DataTable" x:Key="dtDelitos">[dtDelitos]</OutArgument>
+                                    </ui:InvokeCode.Arguments>
+                                  </ui:InvokeCode>
+                                  <ui:InvokeCode ContinueOnError="{x:Null}" Code="' Combinar ambas tablas para buscar títulos&#xA;Dim dtTitulos As System.Data.DataTable = Nothing&#xA;&#xA;If extractedDataTableThird IsNot Nothing AndAlso extractedDataTableThird.Rows.Count &gt; 0 Then&#xA;    dtTitulos = extractedDataTableThird&#xA;ElseIf extractedDataTableFourth IsNot Nothing AndAlso extractedDataTableFourth.Rows.Count &gt; 0 Then&#xA;    dtTitulos = extractedDataTableFourth&#xA;End If&#xA;&#xA;' Clasificación base por títulos&#xA;If dtTitulos Is Nothing OrElse dtTitulos.Rows.Count = 0 Then&#xA;    clasificacionFinal = &quot;rechazado&quot;&#xA;Else&#xA;    Dim tieneIngenieria As Boolean = False&#xA;    &#xA;    For Each fila As System.Data.DataRow In dtTitulos.Rows&#xA;        Dim titulo As String = fila(&quot;titulo&quot;).ToString().ToUpper()&#xA;        If titulo.Contains(&quot;INGENI&quot;) Then&#xA;            tieneIngenieria = True&#xA;        End If&#xA;    Next&#xA;    &#xA;    If tieneIngenieria Then&#xA;        ' Tiene ingeniería, verificar si tiene cuarto nivel&#xA;        Dim tieneCuartoNivel As Boolean = (extractedDataTableThird IsNot Nothing AndAlso extractedDataTableThird.Rows.Count &gt; 0) AndAlso (extractedDataTableFourth IsNot Nothing AndAlso extractedDataTableFourth.Rows.Count &gt; 0)&#xA;        &#xA;        If tieneCuartoNivel Then&#xA;            clasificacionFinal = &quot;preferido&quot;&#xA;        Else&#xA;            clasificacionFinal = &quot;apto&quot;&#xA;        End If&#xA;    Else&#xA;        clasificacionFinal = &quot;pendiente&quot;&#xA;    End If&#xA;End If&#xA;&#xA;' Override por antecedentes graves&#xA;If tieneAntecedentes Then&#xA;    Dim delitoGrave As Boolean = False&#xA;    If dtDelitos IsNot Nothing Then&#xA;        For Each fila As System.Data.DataRow In dtDelitos.Rows&#xA;            Dim delito As String = fila(&quot;delito&quot;).ToString().ToUpper()&#xA;            If delito.Contains(&quot;PROPIEDAD&quot;) OrElse delito.Contains(&quot;ROBO&quot;) OrElse delito.Contains(&quot;HURTO&quot;) OrElse delito.Contains(&quot;ESTAFA&quot;) OrElse delito.Contains(&quot;LIBERTAD&quot;) OrElse delito.Contains(&quot;SECUESTR&quot;) Then&#xA;                delitoGrave = True&#xA;            End If&#xA;        Next&#xA;    End If&#xA;    &#xA;    If delitoGrave Then&#xA;        clasificacionFinal = &quot;no_apto&quot;&#xA;    End If&#xA;End If&#xA;" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="524,197" sap2010:WorkflowViewState.IdRef="InvokeCode_4">
+                                    <ui:InvokeCode.Arguments>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="extractedDataTableThird">[extractedDataTableThird]</InArgument>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="extractedDataTableFourth">[extractedDataTableFourth]</InArgument>
+                                      <InArgument x:TypeArguments="x:Boolean" x:Key="tieneAntecedentes">[tieneAntecedentes]</InArgument>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="dtDelitos">[dtDelitos]</InArgument>
+                                      <OutArgument x:TypeArguments="x:String" x:Key="clasificacionFinal">[clasificacionFinal]</OutArgument>
+                                    </ui:InvokeCode.Arguments>
+                                  </ui:InvokeCode>
+                                  <ws:ExecuteNonQuery DatabasePath="{x:Null}" Connection="[sqliteConn]" DisplayName="Insertar datos candidato" sap:VirtualizedContainerService.HintSize="524,167" sap2010:WorkflowViewState.IdRef="ExecuteNonQuery_1">
+                                    <ws:ExecuteNonQuery.SQLCommand>
+                                      <InArgument x:TypeArguments="x:String">
+                                        <VisualBasicValue x:TypeArguments="x:String" ExpressionText="&quot;INSERT OR REPLACE INTO candidatos (cedula, clasificacion, fecha_procesamiento) VALUES ('&quot; &amp; cedulaActual &amp; &quot;', '&quot; &amp; clasificacionFinal &amp; &quot;', datetime('now'))&quot;" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_4" />
+                                      </InArgument>
+                                    </ws:ExecuteNonQuery.SQLCommand>
+                                  </ws:ExecuteNonQuery>
+                                  <ui:InvokeCode ContinueOnError="{x:Null}" Code="' Insertar títulos de tercero y cuarto nivel&#xA;If extractedDataTableThird IsNot Nothing AndAlso extractedDataTableThird.Rows.Count &gt; 0 Then&#xA;    For Each fila As System.Data.DataRow In extractedDataTableThird.Rows&#xA;        Dim sql As String = &quot;INSERT INTO titulos (cedula, titulo, institucion, nivel, fecha_registro) VALUES ('&quot; &amp; cedulaActual &amp; &quot;', '&quot; &amp; fila(&quot;titulo&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;ies&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;tipo&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;fecha_reg&quot;).ToString &amp; &quot;')&quot;&#xA;        Dim cmd As New System.Data.SQLite.SQLiteCommand(sql, sqliteConn)&#xA;        cmd.ExecuteNonQuery()&#xA;    Next&#xA;End If&#xA;&#xA;If extractedDataTableFourth IsNot Nothing AndAlso extractedDataTableFourth.Rows.Count &gt; 0 Then&#xA;    For Each fila As System.Data.DataRow In extractedDataTableFourth.Rows&#xA;        Dim sql As String = &quot;INSERT INTO titulos (cedula, titulo, institucion, nivel, fecha_registro) VALUES ('&quot; &amp; cedulaActual &amp; &quot;', '&quot; &amp; fila(&quot;titulo&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;ies&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;tipo&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;fecha_registro&quot;).ToString &amp; &quot;')&quot;&#xA;        Dim cmd As New System.Data.SQLite.SQLiteCommand(sql, sqliteConn)&#xA;        cmd.ExecuteNonQuery()&#xA;    Next&#xA;End If" DisplayName="Insertar datos titulos" sap:VirtualizedContainerService.HintSize="524,197" sap2010:WorkflowViewState.IdRef="InvokeCode_5">
+                                    <ui:InvokeCode.Arguments>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="extractedDataTableThird">[extractedDataTableThird]</InArgument>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="extractedDataTableFourth">[extractedDataTableFourth]</InArgument>
+                                      <InArgument x:TypeArguments="x:String" x:Key="cedulaActual">[cedulaActual]</InArgument>
+                                      <InArgument x:TypeArguments="sds:SQLiteConnection" x:Key="sqliteConn">[sqliteConn]</InArgument>
+                                    </ui:InvokeCode.Arguments>
+                                  </ui:InvokeCode>
+                                  <ui:InvokeCode ContinueOnError="{x:Null}" Code="Try&#xD;&#xA;    If tieneAntecedentes AndAlso dtDelitos IsNot Nothing AndAlso dtDelitos.Rows.Count &gt; 0 Then&#xD;&#xA;        For Each fila As System.Data.DataRow In dtDelitos.Rows&#xD;&#xA;            Dim sql As String = &quot;INSERT INTO delitos (cedula, delito, estado_persona) VALUES ('&quot; &amp; cedulaActual &amp; &quot;', '&quot; &amp; fila(&quot;delito&quot;).ToString &amp; &quot;', '&quot; &amp; fila(&quot;estado_en_caso&quot;).ToString &amp; &quot;')&quot;&#xD;&#xA;            Dim cmd As New System.Data.SQLite.SQLiteCommand(sql, sqliteConn)&#xD;&#xA;            cmd.ExecuteNonQuery()&#xD;&#xA;        Next&#xD;&#xA;    End If&#xD;&#xA;Catch ex As Exception&#xD;&#xA;    errorMsg = ex.Message&#xD;&#xA;End Try" DisplayName="Insertar delitos" sap:VirtualizedContainerService.HintSize="524,197" sap2010:WorkflowViewState.IdRef="InvokeCode_6">
+                                    <ui:InvokeCode.Arguments>
+                                      <InArgument x:TypeArguments="x:Boolean" x:Key="tieneAntecedentes">
+                                        <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="tieneAntecedentes" />
+                                      </InArgument>
+                                      <InArgument x:TypeArguments="sd:DataTable" x:Key="dtDelitos">
+                                        <VisualBasicValue x:TypeArguments="sd:DataTable" ExpressionText="dtDelitos" />
+                                      </InArgument>
+                                      <InArgument x:TypeArguments="x:String" x:Key="cedulaActual">
+                                        <VisualBasicValue x:TypeArguments="x:String" ExpressionText="cedulaActual" />
+                                      </InArgument>
+                                      <InArgument x:TypeArguments="sds:SQLiteConnection" x:Key="sqliteConn">
+                                        <VisualBasicValue x:TypeArguments="sds:SQLiteConnection" ExpressionText="sqliteConn" />
+                                      </InArgument>
+                                      <InOutArgument x:TypeArguments="x:String" x:Key="errorMsg">
+                                        <VisualBasicReference x:TypeArguments="x:String" ExpressionText="errorMsg" />
+                                      </InOutArgument>
+                                    </ui:InvokeCode.Arguments>
+                                  </ui:InvokeCode>
+                                  <Assign DisplayName="Establecer la bandera en true, para asignar otra cedula" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="Assign_14">
+                                    <Assign.To>
+                                      <OutArgument x:TypeArguments="x:Boolean">[transaccionExitosa]</OutArgument>
+                                    </Assign.To>
+                                    <Assign.Value>
+                                      <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                                    </Assign.Value>
+                                  </Assign>
+                                  <Assign DisplayName="Establecer la bandera en true, para asignar otra cedula" sap:VirtualizedContainerService.HintSize="524,166" sap2010:WorkflowViewState.IdRef="Assign_15">
+                                    <Assign.To>
+                                      <OutArgument x:TypeArguments="x:Int32">[itemsProcesados]</OutArgument>
+                                    </Assign.To>
+                                    <Assign.Value>
+                                      <InArgument x:TypeArguments="x:Int32">[itemsProcesados + 1]</InArgument>
+                                    </Assign.Value>
+                                  </Assign>
+                                </Sequence>
+                              </TryCatch.Try>
+                              <TryCatch.Catches>
+                                <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                                  <ActivityAction x:TypeArguments="s:Exception">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="558,401" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Assign DisplayName="Establecer la bandera en true, para asignar otra cedula" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="Assign_16">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Boolean">[haySystemException]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Boolean">[True]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <Assign sap:VirtualizedContainerService.HintSize="524,166" sap2010:WorkflowViewState.IdRef="Assign_17">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Int32">[retryCount]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Int32">[retryCount + 1]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </Catch>
+                              </TryCatch.Catches>
+                              <TryCatch.Finally>
+                                <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="558,90" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </Sequence>
+                              </TryCatch.Finally>
+                            </TryCatch>
+                          </Sequence>
+                        </State.Entry>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <av:Point x:Key="ShapeLocation">474,430</av:Point>
+                            <av:Size x:Key="ShapeSize">181,60</av:Size>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <State.Transitions>
+                          <Transition DisplayName="Exito" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_5">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <av:PointCollection x:Key="ConnectorLocation">655,463 685,463 685,274 546,274</av:PointCollection>
+                                <x:Int32 x:Key="SrcConnectionPointIndex">40</x:Int32>
+                                <x:Int32 x:Key="DestConnectionPointIndex">28</x:Int32>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Transition.To>
+                              <x:Reference>__ReferenceID3</x:Reference>
+                            </Transition.To>
+                            <Transition.Condition>
+                              <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="transaccionExitosa = True" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                            </Transition.Condition>
+                          </Transition>
+                          <Transition DisplayName="System Exception Retry" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_6">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <av:PointCollection x:Key="ConnectorLocation">655,481 685,481 685,134 385,134</av:PointCollection>
+                                <x:Int32 x:Key="SrcConnectionPointIndex">64</x:Int32>
+                                <x:Int32 x:Key="DestConnectionPointIndex">28</x:Int32>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Transition.To>
+                              <x:Reference>__ReferenceID0</x:Reference>
+                            </Transition.To>
+                            <Transition.Condition>
+                              <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="retryCount &lt; 3 And haySystemException = True" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_2" />
+                            </Transition.Condition>
+                          </Transition>
+                          <Transition DisplayName="Max retries" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_7">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <av:PointCollection x:Key="ConnectorLocation">474,457 444,457 444,427 311,427</av:PointCollection>
+                                <x:Int32 x:Key="SrcConnectionPointIndex">33</x:Int32>
+                                <x:Int32 x:Key="DestConnectionPointIndex">32</x:Int32>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Transition.To>
+                              <x:Reference>__ReferenceID4</x:Reference>
+                            </Transition.To>
+                            <Transition.Condition>
+                              <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="retryCount &gt;=3 And haySystemException = True" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_3" />
+                            </Transition.Condition>
+                          </Transition>
+                        </State.Transitions>
+                        <State.Variables>
+                          <Variable x:TypeArguments="x:Boolean" Name="tieneAntecedentes" />
+                        </State.Variables>
+                      </State>
+                    </Transition.To>
+                  </Transition>
+                  <Transition DisplayName="Queue vacía" sap:VirtualizedContainerService.HintSize="450,494" sap2010:WorkflowViewState.IdRef="Transition_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">435.6,310 435.6,340 251,340 251,400</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">31</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">46</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.To>
+                      <x:Reference>__ReferenceID4</x:Reference>
+                    </Transition.To>
+                    <Transition.Condition>[hayItem = False]</Transition.Condition>
+                  </Transition>
+                </State.Transitions>
+              </State>
+            </Transition.To>
+          </Transition>
+        </State.Transitions>
+      </State>
+      <x:Reference>__ReferenceID3</x:Reference>
+      <x:Reference>__ReferenceID5</x:Reference>
+      <x:Reference>__ReferenceID4</x:Reference>
+      <x:Reference>__ReferenceID6</x:Reference>
+      <StateMachine.Variables>
+        <Variable x:TypeArguments="x:Boolean" Default="False" Name="haySystemException" />
+        <Variable x:TypeArguments="x:Boolean" Default="False" Name="transaccionExitosa" />
+        <Variable x:TypeArguments="x:Boolean" Default="False" Name="hayItem" />
+        <Variable x:TypeArguments="x:Boolean" Default="False" Name="initFallido" />
+        <Variable x:TypeArguments="sd:DataTable" Name="dtCedulas" />
+        <Variable x:TypeArguments="x:String" Name="cedulaActual" />
+        <Variable x:TypeArguments="scg:List(umm:Office365Message)" Name="listaCorreos" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="itemsProcesados" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="retryCount" />
+        <Variable x:TypeArguments="sds:SQLiteConnection" Name="sqliteConn" />
+        <Variable x:TypeArguments="x:String" Name="apellidoActual" />
+      </StateMachine.Variables>
+    </StateMachine>
+  </Sequence>
+</Activity>

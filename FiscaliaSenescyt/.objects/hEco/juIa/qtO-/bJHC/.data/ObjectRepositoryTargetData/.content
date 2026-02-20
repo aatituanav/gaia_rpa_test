@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZOsjYthgekKddxWAHPwQgQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="gestiondefiscalias.gob.ec/siaf/informacion/web/noticiasdelito/index.php" CVScreenId="d08d980b-ba22-4a65-87ad-e9bf5b1093b9" CvElementArea="1045, 420, 120, 34" CvTextArea="1051, 429, 108, 13" CvTextArgument="Buscar Denuncia" CvType="Button" DesignTimeRectangle="1047, 422, 117, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='btn_buscar_denuncia' tag='INPUT' /&gt;" Guid="90ea7aec-3f3a-4b1e-8b3e-656e1af36a28" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MODULO DE INFORMACION' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d08d980b-ba22-4a65-87ad-e9bf5b1093b9" CvElementArea="909, 420, 118, 33" CvTextArea="914, 429, 106, 16" CvTextArgument="Limpiar Pantalla" CvType="Button" DesignTimeRectangle="911, 422, 114, 30" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='btn_limpiar_pantalla' tag='INPUT' type='button' class='boton btn-acciones' aaname='Limpiar  Pantalla' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Limpiar  Pantalla' /&gt;" Guid="fa34b95f-1121-4855-97f6-260291dfe6fc" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6ac45bb429148cd348c40ec368345579.jpg" xmlns="">0KJ7WS-CazUSK_-_EFYIfzg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

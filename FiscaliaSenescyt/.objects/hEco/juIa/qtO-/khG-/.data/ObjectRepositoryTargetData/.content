@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3M-ihmr1nEaraH8zc38GfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="gestiondefiscalias.gob.ec/siaf/informacion/web/noticiasdelito/index.php" CVScreenId="488f80a4-1c27-4930-9f26-3520ac958df7" CvElementArea="587, 261, 350, 22" CvType="InputBox" DesignTimeRectangle="588, 263, 349, 19" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='ndd' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl id='pwd' type='text' tag='INPUT' class='' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c5bc24f6-e419-4a6c-b9cc-954aa74dbf81" IsResponsive="True" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MODULO DE INFORMACION' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="488f80a4-1c27-4930-9f26-3520ac958df7" CvTextArea="586, 250, 298, 13" CvTextArgument="Ingrese la información relacionada para procesar la búsqueda" CvType="Text" DesignTimeRectangle="588, 251, 295, 11" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ndd' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='STRONG' class='' aaname='Ingrese la información relacionada para procesar la                                 búsqueda' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ingrese la información relacionada para procesar la búsqueda' /&gt;" Guid="4d92e4fd-faba-400e-9dc0-08115f730e6b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fed86964791a269a4128a7ddfc734edb.jpg" xmlns="">0nNHuxAZ0cEu8vGiHlWsB-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

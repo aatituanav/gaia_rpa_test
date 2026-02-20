@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Q5QfZ5qQ_UWzxgE3kRIZmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="354edbc4-54d1-485d-8d80-3399fa6de4df" CvElementArea="180, 605, 304, 40" CvTextArea="225, 620, 144, 11" CvTextArgument="Error Caracteres incorrectos" CvType="Button" DesignTimeRectangle="216, 618, 231, 16" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' /&gt;&lt;webctrl tableRow='7' tag='LI' /&gt;" Guid="c9985a13-58f2-4201-be97-ef01e4c83565" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="354edbc4-54d1-485d-8d80-3399fa6de4df" CvElementArea="180, 605, 304, 40" CvTextArea="257, 620, 112, 11" CvTextArgument="Caracteres incorrectos" CvType="Button" DesignTimeRectangle="258, 620, 111, 12" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='ui-messages-error-detail' type='' tag='SPAN' aaname='Caracteres incorrectos' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Caracteres incorrectos' /&gt;" Guid="af80a674-343e-480c-9c0d-8aad23435fd2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="99b58c3bbf4a77a996f8ca5dc90b9971.jpg" xmlns="">05Kc4vCy0R0m0gq9uIFoRZQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

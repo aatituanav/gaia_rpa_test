@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="l-bvZFflu0WR1jDepRfQmQ" Reference="-wZ_0VtLr0WAyyqtMb-4bw/SGKnmd-1aUuAyG0Iyj__CA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="senescyt.gob.ec/consulta-titulos-web/faces/vista/consulta/consulta.xhtml" CVScreenId="621e4a08-1ed9-41af-88b2-7d0637ab72db" CvElementArea="180, 442, 303, 28" CvType="InputBox" DesignTimeRectangle="180, 443, 303, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='formPrincipal:identificacion' type='text' tag='INPUT' class='ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all' placeholder='Identificación (Cédula/Pasaporte/D.I. País de origen)' aaname='Identificación(Cédula/Pasaporte/D.I. País de origen)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ce041134-5680-458d-86c8-61b9523852bb" IsResponsive="True" ScopeSelectorArgument="&lt;html app='firefox.exe' title='MINEDEC - Ministerio De Educación, Deporte Y Cultura' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="621e4a08-1ed9-41af-88b2-7d0637ab72db" CvTextArea="178, 415, 272, 14" CvTextArgument="Identificación(Cédula/Pasaporte/D.I. País de origen)" CvType="Text" DesignTimeRectangle="180, 413, 269, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='formPrincipal:j_idt15' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='formPrincipal:j_idt17' type='' tag='LABEL' class='ui-outputlabel ui-widget' aaname='Identificación(Cédula/Pasaporte/D.I. País de origen)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Identificación(Cédula/Pasaporte/D.I. País de origen)' /&gt;" Guid="2693b8aa-d7c3-41ee-86cb-dc41be8c374c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1f17407a806d1ea85849b33feaad38e3.jpg" xmlns="">0UN1QqfLsG02HM7UnkBQtOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

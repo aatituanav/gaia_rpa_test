@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "Main.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "29b06b73-2b88-4c43-89c3-d178bdce2ef6",
+        "ActivityIdRef": "CreateConnection_1",
+        "ActivityId": "1.1699",
+        "ActivityName": "Create connection",
+        "IsTransient": false
+      }
+    ]
+  }
+}

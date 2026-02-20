@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Buscar Denuncia",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bJHCwzAuw0OH8Jr0NpyXTw",
+  "Reference": "-wZ_0VtLr0WAyyqtMb-4bw/bJHCwzAuw0OH8Jr0NpyXTw",
+  "ParentRef": "-wZ_0VtLr0WAyyqtMb-4bw/qtO-4QbmUUOy-MhN-AVKxQ",
+  "Created": "2026-02-20T07:07:49.6360531Z",
+  "Updated": "2026-02-20T07:07:49.6360531Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="RD90tr97IkGQgQecWPyFXg" Reference="-wZ_0VtLr0WAyyqtMb-4bw/lW3DVCAfV0Sw3D0wbx3Ujg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Firefox" ContentHash="urbPtjCi5kSo1gjUmoXdtA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABFElEQVQ4T82Tvy8EURDHP++9XbsRXHMNokEUEoeERGgu0fgDNJdodP4KvUb4J7QqEp2G9jo5Wx8XFZGL2Lx9b7yLDVFobpubZiYzme9855eioqiK+VQHkCBVWKhRArBlJ/G/HXnv0Vr/iStxgyFY+u1JTJEzvnEHZptk9Qgbz3J1vs/ezgK3yys03p64npimlWVE5fyVeC+2d4l0D/DB2Y/rJOsdapunaFwAfSe/P+ZlbgbRgjE5yXPBVLm/APAp4nqo9hI4i6zdIGO71JtnvH5EtJopFyeHdOYbOPNIN11k6yGj9sPAitjI4cWEigVxIOdVgZaCQmKM9hC0eCEf2EpInUGZbwojtcbh7rH6LwxX9zfrCwUDfOUwziH6AAAAAElFTkSuQmCC" Reference="-wZ_0VtLr0WAyyqtMb-4bw/lW3DVCAfV0Sw3D0wbx3Ujg" Selector="&lt;html app='firefox.exe' title='MODULO DE INFORMACION' /&gt;" Url="https://www.gestiondefiscalias.gob.ec/siaf/informacion/web/noticiasdelito/index.php" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="6ebb1b7341abcbb7d336328c7750d403.jpg" xmlns="">0ob8fDDgMNkycdviZ7tgT9A</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
